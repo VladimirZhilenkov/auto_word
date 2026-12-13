@@ -77,7 +77,11 @@ output/*.docx
 *.log
 listener_data.xlsx
 docx_files/
-templates
+
+# Не коммитить персональные Word-шаблоны
+templates/*
+!templates/.gitkeep
+
 13-01-2026_11-14-14/
 temp_for_dev
 
@@ -86,3 +90,16 @@ temp_for_dev
 *.temp
 ~$*.docx
 Приказ о зачислении_с ФЛ (2).docx
+
+
+# Executables and archives
+*.exe
+*.zip
+
+# Databases and local configuration
+*.db
+*.sqlite
+*.sqlite3
+db_config.json
+
+test_generate.py
